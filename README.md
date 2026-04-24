@@ -1,1 +1,2 @@
 # Precios-relativos
+La definición de distintos índices de precios es importante, sobre todo para un período en que por obra del mercado (variaciones en la oferta y la demanda), o de la política económica (precios máximos, modificaciones en la política arancelaria, etc.), se modifican los precios relativos entre dos de los niveles mencionados. ¿Pero qué son y cómo se calculan los precios relativos? Son una forma de representar el valor de los bienes, no ya con respecto al valor del dinero, como los índices de precios monetarios, sino en términos de otros bienes. 
